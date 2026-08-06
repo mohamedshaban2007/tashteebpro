@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #050505;
+    --bg-sidebar: #0A0A0A;
+    --bg-card: #0F0F0F;
+    --bg-panel: #111111;
+    --bg-item: #151515;
+    --border-color: #222222;
+    --border-subtle: #333333;
+    --accent-orange: #F27D26;
+  }
+
+  body {
+    font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+    background-color: #050505;
+    color: #E0E0E0;
+  }
+}
+
+/* Custom Scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Sophisticated Dark Glows & Custom Classes */
+.bg-dark-canvas { background-color: #050505; }
+.bg-dark-sidebar { background-color: #0A0A0A; }
+.bg-dark-card { background-color: #0F0F0F; }
+.bg-dark-panel { background-color: #111111; }
+.bg-dark-item { background-color: #151515; }
+
+.border-dark-main { border-color: #222222; }
+.border-dark-subtle { border-color: #333333; }
+
+.text-brand-orange { color: #F27D26; }
+.bg-brand-orange { background-color: #F27D26; }
+.border-brand-orange { border-color: #F27D26; }
+
+.bg-alert-banner { background-color: #421C0E; }
+
